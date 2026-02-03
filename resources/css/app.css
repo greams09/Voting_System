@@ -1,0 +1,65 @@
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .dashboard-card {
+        padding: 15px;
+    }
+    
+    .feature-list li {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    .user-type-badge {
+        position: relative;
+        top: 0;
+        right: 0;
+        display: inline-block;
+        margin-top: 10px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .sidebar, .navbar-custom {
+        display: none;
+    }
+    
+    .main-content {
+        margin-left: 0;
+    }
+    
+    .dashboard-card {
+        break-inside: avoid;
+    }
+}
+
+/* Make select/dropdown controls clearly visible in edit forms */
+select.form-select,
+select.form-control,
+select.filter-select,
+select.bulk-select {
+    background-color: #263238 !important; /* dark slate */
+    color: #e0f2f1 !important; /* light text */
+    border: 1px solid rgba(255,255,255,0.06) !important;
+    border-radius: 6px !important;
+}
+
+/* Ensure option colors are readable when the dropdown is opened */
+select.form-select option,
+select.form-control option,
+select.filter-select option,
+select.bulk-select option {
+    background-color: #263238 !important;
+    color: #e0f2f1 !important;
+}
+
+select.form-select:focus,
+select.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(76,175,80,0.08) !important;
+    border-color: rgba(76,175,80,0.2) !important;
+    outline: none !important;
+}
